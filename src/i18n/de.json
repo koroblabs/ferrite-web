@@ -284,7 +284,7 @@
   },
   "dns": {
     "title": "Eigene DNS-Einträge",
-    "subtitle": "Lokale A / AAAA / CNAME Overrides. Wildcards: *.home.lan",
+    "subtitle": "Lokale A / AAAA / CNAME Overrides. Wildcards: *.home.lan. Ein Name mit Eintrag bekommt für fehlende Typen eine leere Antwort, nie die öffentliche.",
     "add_or_update": "Eintrag hinzufügen oder aktualisieren",
     "field_domain": "Domain",
     "field_type": "Typ",

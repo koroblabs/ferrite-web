@@ -284,7 +284,7 @@
   },
   "dns": {
     "title": "Enregistrements DNS perso",
-    "subtitle": "Overrides locaux A / AAAA / CNAME. Wildcards : *.home.lan",
+    "subtitle": "Overrides locaux A / AAAA / CNAME. Wildcards : *.home.lan. Un nom avec un enregistrement reçoit une réponse vide pour les types qu'il n'a pas, jamais la publique.",
     "add_or_update": "Ajouter ou mettre à jour",
     "field_domain": "Domaine",
     "field_type": "Type",

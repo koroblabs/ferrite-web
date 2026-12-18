@@ -284,7 +284,7 @@
   },
   "dns": {
     "title": "Custom DNS records",
-    "subtitle": "Local A / AAAA / CNAME overrides. Wildcards supported: *.home.lan",
+    "subtitle": "Local A / AAAA / CNAME overrides. Wildcards supported: *.home.lan. A name with a record gets an empty answer for the types it has none of, never the public one.",
     "add_or_update": "Add or update record",
     "field_domain": "Domain",
     "field_type": "Type",

@@ -284,7 +284,7 @@
   },
   "dns": {
     "title": "Registros DNS personalizados",
-    "subtitle": "Overrides locales A / AAAA / CNAME. Wildcards admitidos: *.home.lan",
+    "subtitle": "Overrides locales A / AAAA / CNAME. Wildcards admitidos: *.home.lan. Un nombre con registro recibe una respuesta vacía para los tipos que no tiene, nunca la pública.",
     "add_or_update": "Añadir o actualizar registro",
     "field_domain": "Dominio",
     "field_type": "Tipo",
